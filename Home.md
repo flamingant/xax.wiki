@@ -6,4 +6,5 @@ This is a online repo based on the 'lib' branch of libnpu.
 
 Answers?
 
-* 150207-170341 
+A: * 150207-170341 
+B: * 150207-170753
