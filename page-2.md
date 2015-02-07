@@ -1,0 +1,1 @@
+This is another page. What use are they compared to an external site??
