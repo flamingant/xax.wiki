@@ -13,3 +13,7 @@ hello hello
 A: * 150207-170341 
 B: * 150207-170753
 
+= local
+* 150207-174424 local
+
+= remote
