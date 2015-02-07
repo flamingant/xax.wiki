@@ -4,3 +4,7 @@ Firstly, you get revision history. That's quite nice
 
 Can you download the wiki as a repo?
 
+like this
+
+    git clone git@github.com:username/project.wiki.git
+
