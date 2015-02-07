@@ -2,6 +2,8 @@ Welcome to the xax wiki!
 
 This is a online repo based on the 'lib' branch of libnpu.
 
+added
+
 * what does it mean that we pushed that branch?
 
 Answers?
@@ -10,3 +12,4 @@ hello
 
 A: * 150207-170341 
 B: * 150207-170753
+
