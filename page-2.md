@@ -2,3 +2,5 @@ This is another page. What use are they compared to an external site??
 
 Firstly, you get revision history. That's quite nice
 
+Can you download the wiki as a repo?
+
